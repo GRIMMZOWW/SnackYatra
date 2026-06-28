@@ -1,0 +1,76 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+/* ========================
+   CSS VARIABLES
+======================== */
+:root {
+  --black:        #0a0a0a;
+  --white:        #ffffff;
+  --off-white:    #f7f5f1;
+  --ivory:        #f4eade;
+  --charcoal:     #1c1917;
+  --accent:       #c2540a;
+  --accent-muted: #fed7aa;
+  --taupe:        #8a7968;
+  --gray:         #78716c;
+  --gray-light:   #a8a29e;
+  --border:       #e7e5e4;
+  --container-width: 1280px;
+}
+
+/* ========================
+   RESET
+======================== */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--off-white);
+  color: var(--black);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ========================
+   TYPOGRAPHY
+======================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+}
+
+/* ========================
+   CONTAINER
+======================== */
+.container {
+  width: min(90%, var(--container-width));
+  margin: 0 auto;
+}

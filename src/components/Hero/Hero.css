@@ -1,0 +1,100 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* Very light overlay — video dominates */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.65) 0%,
+    rgba(0,0,0,0.1) 40%,
+    rgba(0,0,0,0.0) 100%
+  );
+}
+
+/* Centered bottom — exactly like Moncler */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero-tag {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: rgba(255,255,255,0.65);
+}
+
+/* Short single line — like "The Language of Detail" */
+.hero h1 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 1;
+  color: #fff;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Two small links — like "SHOP MEN → SHOP WOMEN →" */
+.hero-links {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.hero-link {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  color: rgba(255,255,255,0.85);
+  text-transform: uppercase;
+  transition: color 0.25s;
+  font-weight: 500;
+}
+
+.hero-link:hover { color: white; }
+
+/* Bottom left corner control — like Moncler pause button */
+.hero-controls {
+  position: absolute;
+  bottom: 28px;
+  left: 40px;
+  z-index: 2;
+}
+
+.hero-control-label {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  color: rgba(255,255,255,0.4);
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.4rem; }
+  .hero-links { flex-direction: column; gap: 16px; }
+  .hero-controls { display: none; }
+}

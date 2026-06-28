@@ -1,0 +1,113 @@
+.testi {
+  padding: 130px 0;
+  background: #0a0a0a;
+  color: white;
+  text-align: center;
+}
+
+.testi-inner {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.testi-label {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin-bottom: 60px;
+}
+
+.testi-quote {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.testi-mark {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 8rem;
+  line-height: 0.5;
+  color: var(--accent);
+  opacity: 0.3;
+  margin-bottom: 20px;
+}
+
+.testi-quote p {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.5;
+  color: rgba(255,255,255,0.92);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.testi-author {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 50px;
+}
+
+.testi-author strong {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.testi-author span {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+}
+
+/* Controls */
+.testi-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.testi-controls > button {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  width: 44px; height: 44px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.testi-controls > button:hover {
+  background: white;
+  color: black;
+  border-color: white;
+}
+
+.testi-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.testi-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.25);
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+  padding: 0;
+}
+
+.testi-dot.active {
+  background: var(--accent);
+  transform: scale(1.4);
+}
+
+@media (max-width: 768px) {
+  .testi-quote p { font-size: 1.4rem; }
+  .testi-mark { font-size: 6rem; }
+}

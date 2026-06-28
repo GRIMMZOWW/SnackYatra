@@ -1,0 +1,105 @@
+.editorial-banner {
+  position: relative;
+  height: 85vh;
+  min-height: 650px;
+
+  display: flex;
+  align-items: center;
+
+  background-image: url("../../assets/images/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+.editorial-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.82),
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.15)
+  );
+}
+
+.editorial-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 650px;
+
+  color: white;
+}
+
+.editorial-label {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: .85rem;
+
+  margin-bottom: 22px;
+
+  color: rgba(255,255,255,.8);
+}
+
+.editorial-content h2 {
+  font-size: clamp(4rem,8vw,6.5rem);
+
+  line-height: .95;
+
+  margin-bottom: 28px;
+}
+
+.editorial-text {
+  font-size: 1.1rem;
+
+  line-height: 1.9;
+
+  max-width: 520px;
+
+  margin-bottom: 45px;
+
+  color: rgba(255,255,255,.85);
+}
+
+.editorial-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 220px;
+  height: 58px;
+
+  border: 1px solid white;
+
+  color: white;
+
+  text-transform: uppercase;
+
+  letter-spacing: 2px;
+
+  transition: all .35s ease;
+}
+
+.editorial-btn:hover {
+  background: white;
+  color: black;
+}
+
+@media (max-width: 900px) {
+
+  .editorial-banner {
+    min-height: 550px;
+    height: auto;
+
+    padding: 120px 0;
+  }
+
+  .editorial-content h2 {
+    font-size: 3rem;
+  }
+
+}

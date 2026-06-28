@@ -1,0 +1,119 @@
+/* Cinematic banner — looks like Moncler video section */
+.footer-cinematic {
+  position: relative;
+  height: 90vh; min-height: 600px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+/* This is where you swap in a <video> tag later */
+.footer-cinematic-bg {
+  position: absolute; inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* parallax effect */
+  transform: scale(1.05);
+  transition: transform 0.1s;
+}
+
+.footer-cinematic-overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.52);
+}
+
+.footer-cinematic-content {
+  position: relative; z-index: 2;
+  max-width: 700px; padding: 0 24px;
+}
+
+.footer-cinematic-label {
+  text-transform: uppercase; letter-spacing: 5px;
+  font-size: 0.75rem; color: rgba(255,255,255,0.7);
+  margin-bottom: 28px;
+}
+
+.footer-cinematic-content h2 {
+  font-size: clamp(3.5rem, 7vw, 6.5rem);
+  line-height: 0.95; color: white; margin-bottom: 20px;
+}
+
+.footer-cinematic-content > p {
+  color: rgba(255,255,255,0.7);
+  font-size: 1rem; line-height: 1.7; margin-bottom: 44px;
+}
+
+.footer-cinematic-btn {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 220px; height: 58px;
+  border: 1px solid rgba(255,255,255,0.8);
+  color: white; font-size: 0.78rem;
+  text-transform: uppercase; letter-spacing: 3px;
+  font-weight: 600; transition: all 0.35s;
+}
+.footer-cinematic-btn:hover {
+  background: white; color: black;
+}
+
+/* Dark footer */
+.footer-main {
+  background: #0a0a0a; color: white;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 50px;
+  padding: 80px 0 50px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.footer-brand h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem; font-weight: 400;
+  letter-spacing: 0.14em; margin-bottom: 16px;
+}
+
+.footer-brand p {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.88rem; line-height: 1.8; max-width: 280px;
+}
+
+.footer-col {
+  display: flex; flex-direction: column; gap: 12px;
+  padding-top: 4px;
+}
+
+.footer-col-title {
+  font-size: 0.68rem; text-transform: uppercase;
+  letter-spacing: 3px; color: rgba(255,255,255,0.35);
+  margin-bottom: 4px; font-weight: 600;
+}
+
+.footer-col a {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.85rem; transition: color 0.25s;
+}
+.footer-col a:hover { color: white; }
+
+.footer-bottom {
+  display: flex; justify-content: space-between;
+  align-items: center; padding: 26px 0;
+}
+
+.footer-bottom p {
+  color: rgba(255,255,255,0.25);
+  font-size: 0.75rem; letter-spacing: 0.5px;
+}
+
+@media (max-width: 900px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; gap: 40px; padding: 60px 0 40px; }
+  .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+  .footer-cinematic-bg { background-attachment: scroll; } /* parallax off on mobile */
+}
+
+@media (max-width: 600px) {
+  .footer-inner { grid-template-columns: 1fr; }
+}

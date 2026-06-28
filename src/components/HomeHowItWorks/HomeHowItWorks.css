@@ -1,0 +1,54 @@
+.hiw { padding: 120px 0 140px; background: white; }
+
+.hiw-header { text-align: center; margin-bottom: 80px; }
+
+.hiw-label {
+  color: var(--accent); text-transform: uppercase;
+  letter-spacing: 4px; font-size: 0.78rem; margin-bottom: 16px;
+}
+
+.hiw-header h2 {
+  font-size: clamp(2.8rem, 4vw, 4.5rem); line-height: 1;
+}
+
+.hiw-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.hiw-step { text-align: center; }
+
+.hiw-number {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4rem; font-weight: 700;
+  color: var(--accent); opacity: 0.25;
+  margin-bottom: 20px; line-height: 1;
+}
+
+.hiw-step h3 {
+  font-size: 1.6rem; margin-bottom: 16px;
+}
+
+.hiw-step p {
+  color: var(--gray); line-height: 1.8; font-size: 0.95rem;
+}
+
+.hiw-cta { text-align: center; }
+
+.hiw-btn {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  padding: 0 56px; height: 58px;
+  background: var(--black); color: white;
+  font-size: 0.78rem; text-transform: uppercase;
+  letter-spacing: 3px; font-weight: 600;
+  transition: background 0.3s;
+}
+.hiw-btn:hover { background: var(--accent); }
+
+@media (max-width: 860px) {
+  .hiw-steps { grid-template-columns: 1fr; gap: 50px; }
+}

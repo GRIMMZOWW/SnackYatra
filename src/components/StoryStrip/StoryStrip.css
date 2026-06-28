@@ -1,0 +1,40 @@
+.strip { padding: 120px 0; background: var(--charcoal); color: white; }
+
+.strip-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+}
+
+.strip-label {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 4px; font-size: 0.75rem; margin-bottom: 20px;
+}
+
+.strip-left h2 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1.05; color: white;
+}
+
+.strip-text {
+  color: rgba(255,255,255,0.6);
+  line-height: 1.9; font-size: 0.95rem; margin-bottom: 50px;
+}
+
+.strip-stats { display: flex; gap: 50px; }
+
+.strip-stat h3 {
+  font-size: 3rem; color: white; line-height: 1; margin-bottom: 6px;
+}
+
+.strip-stat p {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px;
+}
+
+@media (max-width: 860px) {
+  .strip-inner { grid-template-columns: 1fr; gap: 40px; }
+  .strip-stats { gap: 30px; }
+  .strip-stat h3 { font-size: 2.2rem; }
+}

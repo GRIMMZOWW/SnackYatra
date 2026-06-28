@@ -1,0 +1,95 @@
+/* Hero */
+.about-hero {
+  position: relative;
+  height: 100vh; min-height: 650px;
+  display: flex; align-items: flex-end;
+  overflow: hidden;
+}
+
+.about-hero-img {
+  position: absolute; inset: 0;
+}
+.about-hero-img img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+
+.about-hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.2) 100%);
+}
+
+.about-hero-content {
+  position: relative; z-index: 2;
+  padding-bottom: 100px;
+}
+
+.about-label {
+  text-transform: uppercase; letter-spacing: 4px;
+  font-size: 0.75rem; color: var(--accent); margin-bottom: 20px;
+  display: block;
+}
+.about-label.centered { text-align: center; }
+
+.about-hero-content h1 {
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  line-height: 1; color: white;
+}
+
+/* Mission */
+.about-mission { padding: 120px 0; background: white; }
+
+.about-mission-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+}
+
+.about-mission-left h2 {
+  font-size: clamp(2.5rem, 4vw, 4rem); line-height: 1;
+}
+
+.about-mission-right p {
+  color: var(--gray); line-height: 1.9;
+  font-size: 0.95rem; margin-bottom: 22px;
+}
+.about-mission-right p:last-child { margin-bottom: 0; }
+.about-mission-right strong { color: var(--black); font-weight: 600; }
+
+/* Values */
+.about-values { padding: 120px 0; background: var(--off-white); }
+
+.about-values h2.centered {
+  text-align: center;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1; margin-bottom: 70px;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.av-card {
+  padding: 40px 36px;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.av-num {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3.5rem; font-weight: 700;
+  color: var(--accent); opacity: 0.2;
+  display: block; line-height: 1; margin-bottom: 20px;
+}
+
+.av-card h3 { font-size: 1.5rem; margin-bottom: 14px; }
+.av-card p { color: var(--gray); line-height: 1.8; font-size: 0.92rem; }
+
+/* ── REMOVED the dark CTA section entirely ── */
+/* Footer cinematic handles the CTA — no duplicate needed */
+
+@media (max-width: 900px) {
+  .about-mission-inner { grid-template-columns: 1fr; gap: 40px; }
+  .about-values-grid { grid-template-columns: 1fr; }
+}
